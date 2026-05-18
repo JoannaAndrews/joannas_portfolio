@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@source "./src/**/*.{js,jsx}";
+
+:root {
+  --text: #9ca3af;
+  --text-h: #f3f4f6;
+  --bg: #000;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: var(--sans);
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button {
+  background: transparent;
+  color: inherit;
+}
+
+h1,
+h2 {
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+}
+
+p {
+  margin: 0;
+}
+
+.skill-btn {
+  color: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.skill-btn:hover {
+  color: #fdba74;
+  border-color: #fdba74;
+}
+
+.filter-btn {
+  color: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  transition: color 0.2s, border-color 0.2s, 0.2s;
+}
+
+.filter-btn:hover {
+  color: #fdba74;
+  border-color: #fdba74;
+}
+
+.filter-btn.active {
+  background: #fdba74;
+  color: black;
+  border-color: #fdba74;
+}
+
+.project-grid {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #010101;
+  gap: 24px;
+  padding-bottom: 16px;
+}
+
+.social-btn {
+  color: rgba(255, 255, 255, 0.7);
+  border: 1px solid #fdba74;
+  background: transparent;
+  transition: color 0.2s, border-color 0.2s;
+  border-radius: 20px;
+  width: 200px;
+  justify-content: center;
+
+}
+
+background .social-btn:hover {
+  color: #fdba74;
+  border-color: #fdba74;
+}

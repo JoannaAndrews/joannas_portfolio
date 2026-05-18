@@ -1,0 +1,137 @@
+[
+  {
+    "title": "Dashboard for Live Inventory Tracking",
+    "categories": [
+      "Fullstack",
+      "Robotics / IoT"
+    ],
+    "technologies_used": [
+      "React",
+      "JavaScript",
+      "Express",
+      "MongoDB",
+      "Cloudflare KV Worker",
+      "LoRaWAN Protocol",
+      "TTN",
+      "Arduino"
+    ],
+    "description_brief": "A real-time dashboard for monitoring weight of food in a cabinet using IoT and load cells",
+    "description_long": "This inventory tracking dashboard was developed in a partnership with the non-profit organization Food Not Bombs, which is an organization in Ithaca that provides food assistance to the local Ithaca community. Our team designed a IoT-powered food cabinet which uses strain gauges to detect the weight of food items in the cabinet and then transmits that information to our web application, which displays the weight data in a clear and insightful format. \n\nThe system architecture included multiple stages of cloud integration for data logging and presentation. After sensor data was transmitted to TTN, an MQTT client subscribed to uplink topics and retrieved the incoming data packets. These readings were then processed through a Cloudflare Key-Value (KV) Worker backend, where timestamped weight and battery data were stored for persistence and historical tracking. The stored data were accessed by a frontend web dashboard designed specifically for community volunteers and partners. The dashboard displayed cabinet fullness levels, weight history graphs, and battery information through an intuitive graphical interface. In the UI, we implemented an interactive graph which shows the weight measurements taken for the food in the food cabinet over time. Additionally, we included a bar graph as an easy-to-view visual that automatically becomes more filled in when the cabinet is more full, and vice versa. When the cabinet is <25% full, the bar turns red. Otherwise, the bar turns yellow when the capacity is 50% and turns green once the cabinet exceeds 50% capacity. This percentage is calculated relative to a dynamically updating ‘baseline weight’ value, which starts at a default value of 30 lbs and updates when the current weight reading increases by 30% from the previous reading, signaling that the cabinet has been restocked. \n\nBased on feedback from our community partner, we have also implemented a notification feature to send automatic notifications to all ‘empty notification’ subscribers when the cabinet is 5% full, and to send notifications to all ‘filled notification’ subscribers when a volunteer presses a button to indicate that the cabinet has been restocked. Users who create an account can select which notifications they want to subscribe to within their profile settings page (Fig. 20). In order to safeguard notification features from potentially malicious users, we created a custom organization code for our community partner and required that this code be used for creating a new account within the website. Users who are not affiliated with the community partner can simply view the website as a guest user, which would allow them to access all the features of the dashboard without giving them access to profile features such as subscriptions and notifications. We have also implemented functionality for retrieving and displaying the current battery percentage to inform users about the current battery status and to make them aware of any potential power concerns.",
+    "images": [
+      "images/dashboard_view.png",
+      "images/login.png",
+      "images/create.png",
+      "images/profile.png",
+      "images/notif.png",
+      "images/graph.png"
+    ]
+  },
+  {
+    "title": "Interactive Garden Game",
+    "categories": [
+      "OOP / Functional Programming"
+    ],
+    "technologies_used": [
+      "OCaml"
+    ],
+    "description_brief": "A functional programming game simulating plant growth and interactive garden behavior",
+    "description_long": "This game was developed in OCaml using compilation units for a plant, garden, store, and recipe crafting unit. The project also utilized arrays, higher order programming, recursion, and reference values. The game features a garden in which the user can tend (feed/water/neglect) plants in their garden. The user purchases plants from a store. Every time the user opens the store, some items may randomly be discounted, allowing the user to purchase items at a lower price. Purchased plants are immediately added to the users garden, while purchased items (i.e. eggs, milk) are immediately added to the inventory.The user can harvest plants once they reach maturity, upon which the plants are added to the inventory. \n\nUsers can select the recipes they want to craft from a menu of recipes, and they can view which items they are missing if they don't have the ingredients for a particular recipe. Once the user has collected all the necessary ingredients from their inventory, they can craft a recipe, which will then be added to their inventory. Items in the inventory can be sold at a value greater than their sale price to increase the user's money. \n\nThe user progresses through the game in days. At every day, they are alloted 10 actions (i.e. sell, feed, harvest) which they can perform within their garden. At the end of each day, there is the possibility that a random event will occur. This event can be bad (garden trampled by a vengeful dragon) or good (garden visited by benevolent fairies.) To protect themselves from tragedies, users can purchase ladybugs from the store to improve their luck and reduce their chance of getting a bad event, or they can purchase clovers/cacti to increase their defense and thereby incur less damage from these tragedies.The game ends when the player either runs out of money or successfully reaches 50 days without losing all of their money. For this project, I collaborated with a team including 4 other team members. I contributed to organizing team meetings and allocating tasks to group members during the completion of this project. ",
+    "images": [
+      "images/garden_intro.png",
+      "images/menu.png",
+      "images/store.png",
+      "images/tend.png",
+      "images/harvest.png",
+      "images/random.png"
+    ]
+  },
+  {
+    "title": "Spaceship and Galaxy Game",
+    "categories": [
+      "OOP / Functional Programming"
+    ],
+    "technologies_used": [
+      "Python"
+    ],
+    "description_brief": "A Python-based game featuring a rocket ship that must evade and destroy asteroids",
+    "description_long": "This game was developed in Python using the Game2d package provided by Cornell University. The game features a Ship capable of firing bullets at asteroids that drift across the screen. When the ship hits a medium/large asteroid with a bullet, it splits the asteroid into 3 asteroids of the next smallest sides. (a large asteroid splits into 3 medium asteroids, and a medium asteroid splits into 3 small asteroids) When a small asteroid is hit, it disappears from the game. The player has 3 lives. If the ship is hit by asteroids 3 times, then the player loses. However, if the player hits all the asteroids with a bullet without losing all 3 lives, they win the game and receive a congratulatory message. While the player still has lives remaining, they are given the option to continue the game each time they are hit. When they lose all their lives, they are given a message to indicate that they lost the game.",
+    "images": [
+      "images/rocket.png"
+    ]
+  },
+  {
+    "title": "Task Management Application",
+    "categories": [
+      "Fullstack"
+    ],
+    "technologies_used": [
+      "React",
+      "JavaScript",
+      "Express",
+      "Firebase Authentication",
+      "FireStore DB",
+      "Docker",
+      "GCP"
+    ],
+    "description_brief": "A cloud-hosted task management platform with real-time sync and secure user authentication",
+    "description_long": "For this project, I built and deployed a containerized full-stack task management system supporting multi-user authentication and real-time task operations. I designed backend APIs (Express) and integrated Firebase Authentication + Firestore for scalable user and data management. I implemented an analytics dashboard to track task completion trends and a session timer to support productivity workflows. Also, I deployed this application via Docker on Google Cloud Platform, ensuring reproducible builds and scalable deployment. I structured a React frontend for a responsive UI and efficient state management across user sessions ",
+    "images": [
+      "images/tasks.png",
+      "images/selected.png",
+      "images/stats.png",
+      "images/timer.png",
+      "images/welcome.png"
+    ]
+  },
+  {
+    "title": "Books and Beauty AI",
+    "categories": [
+      "Fullstack",
+      "Machine Learning"
+    ],
+    "technologies_used": [
+      "React",
+      "JavaScript",
+      "Express"
+    ],
+    "description_brief": "A web application for providing makeup look recommendations based on book descriptions",
+    "description_long": "I built and deployed a full-stack web app that generates creative makeup look recommendations based on the aesthetic and themes of book descriptions, integrating the Google Books API to retrieve book metadata and descriptions from user search queries. I used OpenRouterʼs Gemma 3 endpoint to generate AI-powered makeup looks with custom prompt engineering. I also designed a responsive React.js frontend for users to search for books and view personalized recommendations",
+    "images": [
+      "images/search_page.png",
+      "images/search_results.png",
+      "images/anne.png"
+    ]
+  },
+  {
+    "title": "Autonomous Robotic Car",
+    "categories": [
+      "Robotics / IoT"
+    ],
+    "technologies_used": [
+      "QTI Sensors",
+      "Arduino"
+    ],
+    "description_brief": "An autonomous Arduino‑powered robot capable of navigation and cube collection",
+    "description_long": "I designed and built an autonomous robotic car that navigates a board, detects borders, and collects colored cubes. Additionally, I programmed Arduino logic for sensor fusion using QTI and color sensors. I implemented navigation algorithms, motor control via H-bridges, and state-based decision logic, focusing on reliable detection, smooth movement, and robust autonomous behavior.",
+    "images": [
+      "images/robot_car.png"
+    ]
+  },
+  {
+    "title": "Autonomous Car for Plant Identification",
+    "categories": [
+      "Robotics / IoT",
+      "Machine Learning"
+    ],
+    "technologies_used": [
+      "Computer Vision",
+      "Raspberry Pi",
+      "Arduino"
+    ],
+    "description_brief": "A robotic system that identifies and collects plants using computer vision",
+    "description_long": "In this project, I built a Raspberry-Pi-powered robotic car capable of identifying good vs. bad plants using a custom‑trained computer vision model. I integrated dual‑camera input, servo‑controlled robotic arm movements, and Arduino‑based navigation logic. I also implemented model export, real‑time inference, and coordinated arm actions (grip, release, positioning). I implemented line-following and path-planning capabilities for autonomous movement.",
+    "images": [
+      "images/task_car.png"
+    ]
+  }
+]
